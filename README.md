@@ -75,26 +75,24 @@ http://127.0.0.1:5000
 
 ## 3. Comandos Git utilizados
 
-Os comandos abaixo permitem inicializar o repositório, adicionar os arquivos, registrar alterações e enviar o projeto para o GitHub.
+Os comandos abaixo foram utilizados para inicializar o repositório, adicionar os arquivos, registrar alterações e enviar o projeto para o GitHub.
 
- Comando - Descrição 
+### Descrição dos comandos
 
- git init - Inicializa um repositório Git local. 
- git status - Exibe o estado dos arquivos do projeto. 
- git add . - Adiciona os arquivos para serem incluídos no próximo commit. 
- git commit -m "Mensagem" - Registra as alterações no histórico do Git. 
- git branch -M main - Define o nome da branch principal como main. 
- git remote add origin URL - Conecta o repositório local ao repositório remoto do GitHub. 
- git push -u origin main - Envia os arquivos e commits para o GitHub. 
+- git init — Inicializa um repositório Git local.
+- git status — Exibe o estado dos arquivos do projeto.
+- git add . — Adiciona os arquivos para serem incluídos no próximo commit.
+- git commit -m "Mensagem" — Registra as alterações no histórico do Git.
+- git branch -M main — Define o nome da branch principal como main.
+- git remote add origin URL — Conecta o repositório local ao repositório remoto do GitHub.
+- git push -u origin main — Envia os arquivos e commits para o GitHub.
 
 ### Exemplo de sequência de comandos
 
 bash
 git init
 git add .
-git commit -m "Primeiro commit"
+git commit -m "Primeiro commit do sistema"
 git branch -M main
-git remote add origin URL_DO_REPOSITORIO
+git remote add origin https://github.com/leonardoandrade020896-eng/prova-flask-ds1-feita.git
 git push -u origin main
-
-Observação: substitua URL_DO_REPOSITORIO pelo endereço do seu repositório no GitHub.
