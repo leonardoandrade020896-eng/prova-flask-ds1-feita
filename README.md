@@ -31,7 +31,6 @@ O sistema permite:
 
 ### Passo 1 – Clonar o repositório
 
-bash
 git clone URL_DO_REPOSITORIO
 
 
@@ -39,13 +38,11 @@ Substitua `URL_DO_REPOSITORIO` pelo endereço do repositório no GitHub.
 
 ### Passo 2 – Acessar a pasta do projeto
 
-bash
 cd NOME_DA_PASTA
 
 
 ### Passo 3 – Criar o ambiente virtual
 
-bash
 python -m venv venv
 
 
@@ -53,19 +50,16 @@ python -m venv venv
 
 No Windows:
 
-bash
 venv\Scripts\activate
 
 
 ### Passo 5 – Instalar as dependências
 
-bash
 pip install flask flask-sqlalchemy
 
 
 ### Passo 6 – Executar o sistema
 
-bash
 python -m flask --app app run --debug
 
 
@@ -89,7 +83,6 @@ Os comandos abaixo foram utilizados para inicializar o repositório, adicionar o
 
 ### Exemplo de sequência de comandos
 
-bash
 - git init
 - git add .
 - git commit -m "Primeiro commit do sistema"
