@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambiente virtual
+venv/
+.venv/
+
+# Banco de dados
+instance/
+
+# Arquivos enviados pelo usuário
+static/uploads/*
+!static/uploads/padrao.png
+
+# Configurações do editor
+.vscode/
+.idea/
