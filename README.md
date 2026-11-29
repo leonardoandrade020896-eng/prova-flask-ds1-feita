@@ -89,8 +89,6 @@ Os comandos abaixo foram utilizados para inicializar o repositório, adicionar o
 
 ### Exemplo de sequência de comandos
 
-### Exemplo de sequência de comandos
-
 bash
 - git init
 - git add .
