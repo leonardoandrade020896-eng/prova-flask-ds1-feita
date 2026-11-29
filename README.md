@@ -31,14 +31,12 @@ O sistema permite:
 
 ### Passo 1 – Clonar o repositório
 
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/leonardoandrade020896-eng/prova-flask-ds1-feita.git
 
-
-Substitua `URL_DO_REPOSITORIO` pelo endereço do repositório no GitHub.
 
 ### Passo 2 – Acessar a pasta do projeto
 
-cd NOME_DA_PASTA
+cd prova_flask_ds1
 
 
 ### Passo 3 – Criar o ambiente virtual
