@@ -89,10 +89,13 @@ Os comandos abaixo foram utilizados para inicializar o repositório, adicionar o
 
 ### Exemplo de sequência de comandos
 
-bash
+### Exemplo de sequência de comandos
+
+```bash
 git init
 git add .
 git commit -m "Primeiro commit do sistema"
 git branch -M main
 git remote add origin https://github.com/leonardoandrade020896-eng/prova-flask-ds1-feita.git
 git push -u origin main
+```
